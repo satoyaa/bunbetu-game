@@ -6,6 +6,7 @@
   --learn-marker: #f3e5b9;
   box-sizing: border-box;
   height: var(--app-h);
+  isolation: isolate;
   overflow: auto;
   padding: calc(22px + var(--safe-t)) calc(20px + var(--safe-r))
     calc(22px + var(--safe-b)) calc(20px + var(--safe-l));
@@ -13,6 +14,16 @@
   color: var(--learn-ink);
   font-family: 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', Meiryo, sans-serif;
   text-align: left;
+}
+
+.learnContainer::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0 0 auto;
+  height: var(--app-h);
+  background: url('../assets/beauty2.webp') center / cover no-repeat;
+  content: '';
+  pointer-events: none;
 }
 
 .learnLayout {
