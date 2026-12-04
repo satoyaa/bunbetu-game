@@ -3,15 +3,16 @@
   flex-direction: column;
   min-width: 0;
   padding: 18px 12px 14px;
-  border: 1px solid #84a848;
-  border-radius: 16px;
-  background: linear-gradient(165deg, #e3f2cf, #f5fff0 65%, #edfadf);
+  border: 1px solid #d7ccba;
+  border-radius: 9px 4px 4px 9px;
+  background: #f3ede0;
+  box-shadow: 0 2px #d6cbb7, 0 4px #aa9e87;
 }
 
 .learnTopicNavTitle {
   margin: 0 12px 18px;
   padding-bottom: 9px;
-  border-bottom: 4px solid #83bd32;
+  border-bottom: 2px solid #7788a0;
   font-size: clamp(1.25rem, 2.4vw, 1.75rem);
   font-weight: 800;
 }
@@ -28,7 +29,7 @@
 }
 
 .learnTopicList > li + li {
-  border-top: 1px solid #bfd5a2;
+  border-top: 1px solid #d8cdbb;
 }
 
 .learnTopicButton {
@@ -64,12 +65,12 @@
 
 .learnTopicButton::after {
   content: '';
-  color: #4e731e;
+  color: #526582;
 }
 
 .learnTopicButton[aria-pressed='true'] {
-  box-shadow: inset 4px 0 #599519;
-  background: #e3f5ad;
+  box-shadow: inset 4px 0 #526b92;
+  background: #dce5f1;
 }
 
 @media (forced-colors: active) {
@@ -81,11 +82,11 @@
 
 @media (hover: hover) {
   .learnTopicButton:hover {
-    background: #eaf7ca;
+    background: #e8e2d5;
   }
 
   .learnTopicButton[aria-pressed='true']:hover {
-    background: #d9f28e;
+    background: #d2deef;
   }
 }
 
@@ -108,7 +109,6 @@
   .learnTopicNavTitle {
     margin: 0 0 8px;
     padding-bottom: 5px;
-    border-bottom-width: 3px;
   }
 
   .learnTopicList {

@@ -5,13 +5,15 @@
   flex-direction: column;
   min-width: 0;
   padding: 22px clamp(14px, 2.5vw, 30px) 16px var(--note-inset);
-  border: 1px solid #ccd9c3;
-  border-radius: 16px;
+  border: 1px solid #d5ccba;
+  border-radius: 5px 10px 10px 5px;
   background:
-    linear-gradient(90deg, transparent calc(var(--note-inset) - 10px), #f4c9bf calc(var(--note-inset) - 10px), #f4c9bf calc(var(--note-inset) - 9px), transparent calc(var(--note-inset) - 9px)) 0 126px / 100% calc(100% - 141px) no-repeat,
-    repeating-linear-gradient(transparent 0 25px, #eaf0f2 25px 26px) 0 126px / 100% calc(100% - 141px) no-repeat,
-    #fffefa;
-  box-shadow: 0 3px 9px #3c5c2826;
+    repeating-linear-gradient(90deg, transparent 0 19px, #e1ddd36b 19px 20px)
+      18px 108px / calc(100% - 36px) calc(100% - 124px) no-repeat,
+    repeating-linear-gradient(transparent 0 19px, #e1ddd38c 19px 20px)
+      18px 108px / calc(100% - 36px) calc(100% - 124px) no-repeat,
+    var(--learn-paper);
+  box-shadow: 0 2px #e4dac6, 0 4px #c9bea8, 0 5px #9d9586;
 }
 
 .learnNotebook::before {
@@ -20,7 +22,7 @@
   inset: 19px auto 19px -10px;
   width: 23px;
   background:
-    radial-gradient(ellipse 11px 5px at 11px 12px, transparent 6px, #6c7156 8px, #aeb49b 9px, transparent 11px)
+    radial-gradient(ellipse 11px 5px at 11px 12px, transparent 6px, #323d4c 8px, #a5afbb 9px, transparent 11px)
     0 0 / 23px 30px repeat-y;
   content: '';
   pointer-events: none;
@@ -31,7 +33,7 @@
   max-width: 100%;
   margin: 0 0 19px;
   padding-bottom: 8px;
-  border-bottom: 5px solid #74ae25;
+  border-bottom: 3px solid #60728b;
   font-family: 'Noto Serif JP', 'Yu Mincho', 'Hiragino Mincho ProN', serif;
   font-size: clamp(1.65rem, 4.1vw, 2.8rem);
   font-weight: 700;
@@ -45,8 +47,8 @@
   max-width: 100%;
   margin: 0 0 10px;
   padding: 7px 14px;
-  border-radius: 16px 12px 17px 9px;
-  background: #ffec81;
+  border-radius: 3px;
+  background: var(--learn-marker);
   font-size: clamp(1.18rem, 2.65vw, 1.9rem);
   font-weight: 800;
   line-height: 1.45;
@@ -62,12 +64,12 @@
 }
 
 .learnExplanationList > li + li {
-  border-top: 1px solid #dce5db;
+  border-top: 1px solid #d8d2c5;
 }
 
 .learnPending {
   margin: 10px 0 24px;
-  color: #38502d;
+  color: #505b69;
 }
 
 .learnNoteFooter {
@@ -99,7 +101,7 @@
 
   .learnNoteTitle {
     margin-bottom: 13px;
-    border-bottom-width: 4px;
+    border-bottom-width: 2px;
   }
 }
 
