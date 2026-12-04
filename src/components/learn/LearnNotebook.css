@@ -1,0 +1,110 @@
+.learnNotebook {
+  --note-inset: clamp(24px, 4vw, 48px);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 22px clamp(14px, 2.5vw, 30px) 16px var(--note-inset);
+  border: 1px solid #ccd9c3;
+  border-radius: 16px;
+  background:
+    linear-gradient(90deg, transparent calc(var(--note-inset) - 10px), #f4c9bf calc(var(--note-inset) - 10px), #f4c9bf calc(var(--note-inset) - 9px), transparent calc(var(--note-inset) - 9px)) 0 126px / 100% calc(100% - 141px) no-repeat,
+    repeating-linear-gradient(transparent 0 25px, #eaf0f2 25px 26px) 0 126px / 100% calc(100% - 141px) no-repeat,
+    #fffefa;
+  box-shadow: 0 3px 9px #3c5c2826;
+}
+
+.learnNotebook::before {
+  position: absolute;
+  z-index: 1;
+  inset: 19px auto 19px -10px;
+  width: 23px;
+  background:
+    radial-gradient(ellipse 11px 5px at 11px 12px, transparent 6px, #6c7156 8px, #aeb49b 9px, transparent 11px)
+    0 0 / 23px 30px repeat-y;
+  content: '';
+  pointer-events: none;
+}
+
+.learnNoteTitle {
+  align-self: flex-start;
+  max-width: 100%;
+  margin: 0 0 19px;
+  padding-bottom: 8px;
+  border-bottom: 5px solid #74ae25;
+  font-family: 'Noto Serif JP', 'Yu Mincho', 'Hiragino Mincho ProN', serif;
+  font-size: clamp(1.65rem, 4.1vw, 2.8rem);
+  font-weight: 700;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.learnQuestion {
+  align-self: flex-start;
+  max-width: 100%;
+  margin: 0 0 10px;
+  padding: 7px 14px;
+  border-radius: 16px 12px 17px 9px;
+  background: #ffec81;
+  font-size: clamp(1.18rem, 2.65vw, 1.9rem);
+  font-weight: 800;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.learnExplanationList {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.learnExplanationList > li + li {
+  border-top: 1px solid #dce5db;
+}
+
+.learnPending {
+  margin: 10px 0 24px;
+  color: #38502d;
+}
+
+.learnNoteFooter {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: auto;
+  padding-top: 14px;
+}
+
+@media (min-width: 761px) {
+  .learnExplanationList {
+    flex: 1;
+    grid-auto-rows: minmax(min-content, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .learnNotebook {
+    --note-inset: 24px;
+    padding-top: 18px;
+  }
+
+  .learnNotebook::before {
+    left: -9px;
+    width: 18px;
+    background-size: 18px 30px;
+    background-position-x: -3px;
+  }
+
+  .learnNoteTitle {
+    margin-bottom: 13px;
+    border-bottom-width: 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .learnNoteTitle {
+    font-size: clamp(1.3rem, 5.3vw, 1.65rem);
+  }
+}

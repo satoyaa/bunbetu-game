@@ -1,0 +1,63 @@
+.learnExplanation {
+  display: grid;
+  align-items: center;
+  min-width: 0;
+  padding: 12px 0;
+}
+
+.learnExplanationWithImage {
+  grid-template-columns: minmax(0, 30%) minmax(0, 1fr);
+  gap: clamp(12px, 1.9vw, 24px);
+}
+
+.learnExplanationImage {
+  width: 100%;
+  height: clamp(78px, 10vw, 124px);
+  object-fit: contain;
+}
+
+.learnExplanationWithImage .learnExplanationText {
+  padding-left: clamp(10px, 1.7vw, 21px);
+  border-left: 2px solid #b7cf76;
+}
+
+.learnExplanationHeading {
+  margin: 0 0 5px;
+  font-size: clamp(1.05rem, 2vw, 1.42rem);
+  font-weight: 800;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.learnExplanationHeading span {
+  padding: 0.03em 0.33em;
+  border-radius: 0.55em 0.43em 0.52em 0.36em;
+  background: #e6f8af;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.learnExplanationText p {
+  margin: 0;
+  font-size: clamp(0.98rem, 1.72vw, 1.17rem);
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+@media (max-width: 480px) {
+  .learnExplanationWithImage {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .learnExplanationImage {
+    height: 96px;
+    object-position: left center;
+  }
+
+  .learnExplanationWithImage .learnExplanationText {
+    padding-left: 0;
+    border-left: 0;
+  }
+}

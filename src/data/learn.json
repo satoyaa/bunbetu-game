@@ -1,0 +1,46 @@
+[
+  {
+    "id": "pet-bottle",
+    "title": "ペットボトルのリサイクル",
+    "question": "ペットボトルを分けるのは、なぜ？",
+    "explanations": [
+      {
+        "id": "landfill-space",
+        "heading": "埋め立てる場所には限りがある",
+        "body": "日本では、ごみを埋め立てる場所に限りがある。\n埋め立てが続けば、空きがなくなる。",
+        "image": {
+          "src": "images/guide/流れる前にごみを分別.webp",
+          "alt": ""
+        }
+      },
+      {
+        "id": "recycle-materials",
+        "heading": "リサイクルで埋め立てを減らす",
+        "body": "ごみを資源に戻せば、埋め立てる量を減らせる。\n埋立地がいっぱいになる時期を遅らせられる。",
+        "image": {
+          "src": "images/waste/ペットボトル.webp",
+          "alt": ""
+        }
+      },
+      {
+        "id": "remove-cap-and-label",
+        "heading": "キャップとラベルを外そう",
+        "body": "ボトル本体とは、プラスチックの種類がちがう。\n外したら、地域のルールにそって分けて出そう。",
+        "image": {
+          "src": "images/guide/ペットボトルは分解しよう.webp",
+          "alt": ""
+        }
+      }
+    ]
+  },
+  {
+    "id": "hazardous-waste",
+    "title": "危険物の扱い",
+    "explanations": []
+  },
+  {
+    "id": "paper",
+    "title": "紙のリサイクル",
+    "explanations": []
+  }
+]

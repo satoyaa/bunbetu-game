@@ -1,63 +1,75 @@
 .learnContainer {
-  display: flex;
-  flex-direction: column;
+  box-sizing: border-box;
+  height: var(--app-h);
+  overflow: auto;
+  padding: calc(22px + var(--safe-t)) calc(20px + var(--safe-r))
+    calc(22px + var(--safe-b)) calc(20px + var(--safe-l));
+  background: radial-gradient(ellipse at 72% 12%, #f5fae9 0%, #e9f2db 52%, #d9efcc 100%);
+  color: #182616;
+  font-family: 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', Meiryo, sans-serif;
+  text-align: left;
+}
+
+.learnLayout {
+  display: grid;
+  grid-template-columns: minmax(165px, 20%) minmax(0, 1fr);
+  gap: 18px;
+  min-height: 100%;
+}
+
+.learnContainer :focus-visible {
+  outline: 3px solid #396908;
+  outline-offset: 3px;
+}
+
+.learnAction {
+  display: inline-flex;
+  box-sizing: border-box;
   align-items: center;
   justify-content: center;
-  gap: 24px;
-  min-height: var(--app-h);
-  max-height: var(--app-h);
-  overflow-y: auto;
-  -webkit-overflow-scrolling: touch;
-  padding: calc(24px + var(--safe-t)) calc(20px + var(--safe-r)) calc(24px + var(--safe-b)) calc(20px + var(--safe-l));
-  box-sizing: border-box;
+  gap: 10px;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid #136013;
+  border-radius: 9px;
+  background: linear-gradient(180deg, #22822b, #14631e);
+  color: #fff;
+  font: inherit;
+  font-size: clamp(1rem, 1.85vw, 1.26rem);
+  font-weight: 750;
+  line-height: 1.45;
   text-align: center;
-  font-family: 'Hiragino Maru Gothic ProN', 'Zen Maru Gothic', sans-serif;
-}
-
-.learnTitle {
-  margin: 0;
-  font-size: clamp(1.4rem, 6vw, 2.4rem);
-  color: #166534;
-}
-
-.learnActions {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  width: 100%;
-  max-width: 360px;
-}
-
-.learnButton {
-  border: none;
-  border-radius: 9999px;
-  padding: 14px 24px;
-  min-height: 52px;
-  font-size: clamp(1rem, 4vw, 1.2rem);
-  font-weight: bold;
-  color: #ffffff;
-  background: #22c55e;
+  text-decoration: none;
+  overflow-wrap: anywhere;
   cursor: pointer;
-  transition: transform 0.1s ease;
 }
 
-.learnButton.isSecondary {
-  background: #ffffff;
-  color: #22c55e;
-  border: 3px solid #22c55e;
+@media (hover: hover) {
+  .learnAction:hover {
+    background: #11581a;
+  }
 }
 
-.learnButton:active {
-  transform: scale(0.97);
+.learnVisuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
-@media (min-width: 600px) {
-  .learnActions {
-    flex-direction: row;
-    max-width: 480px;
+@media (max-width: 760px) {
+  .learnContainer {
+    padding: calc(12px + var(--safe-t)) calc(12px + var(--safe-r))
+      calc(14px + var(--safe-b)) calc(12px + var(--safe-l));
   }
 
-  .learnButton {
-    flex: 1;
+  .learnLayout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    gap: 12px;
   }
 }

@@ -1,17 +1,29 @@
-import { usePageTransition } from "../hooks/PageTransition"
-import "./Learn.css"
+import { useState } from 'react'
+import LearnNotebook from '../components/learn/LearnNotebook'
+import LearnTopicNav from '../components/learn/LearnTopicNav'
+import { learnTopics, type LearnTopicId } from '../data/learn'
+import { usePageTransition } from '../hooks/PageTransition'
+import './Learn.css'
 
 export default function Learn() {
   const { goToStart } = usePageTransition()
+  const [selectedTopicId, setSelectedTopicId] = useState<LearnTopicId>()
+  const topic = learnTopics.find(({ id }) => id === selectedTopicId) ?? learnTopics[0]
 
   return (
-    <section className="learnContainer">
-      <h1 className="learnTitle">現在準備中</h1>
-      <div className="learnActions">
-        <button type="button" className="learnButton isSecondary" onClick={goToStart}>
-          スタートページへ
-        </button>
+    <section className="learnContainer" aria-label="ごみ処理の学習">
+      <div className="learnLayout">
+        <LearnTopicNav
+          topics={learnTopics}
+          selectedTopicId={topic?.id}
+          onSelectTopic={setSelectedTopicId}
+          onReturn={goToStart}
+        />
+        <LearnNotebook topic={topic} />
       </div>
+      <p className="learnVisuallyHidden" role="status">
+        {selectedTopicId && topic ? `${topic.title}を表示しました。` : ''}
+      </p>
     </section>
   )
 }
