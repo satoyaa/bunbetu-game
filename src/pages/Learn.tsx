@@ -1,4 +1,6 @@
 import { useState } from 'react'
+import '@fontsource/zen-maru-gothic/700.css'
+import '@fontsource/biz-udpgothic/400.css'
 import LearnNotebook from '../components/learn/LearnNotebook'
 import LearnTopicNav from '../components/learn/LearnTopicNav'
 import { learnTopics, type LearnTopicId } from '../data/learn'

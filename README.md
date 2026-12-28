@@ -33,6 +33,15 @@ npm run dev
 | 有害ごみ.jpg | ©広島市 |
 | 資源ごみ.jpg | ©広島市 |
 
+## 学習ページのフォント
+
+学習ページでは，以下のフォントを Fontsource から取得して自前で配信しています．各書体は SIL Open Font License 1.1 です．著作権表示を含むライセンス全文は `public/licenses/` にあり，ビルド後も `/licenses/` から参照できます．
+
+| 使用箇所 | 書体 | 配布元・ライセンス |
+| :--- | :--- | :--- |
+| 見出し・設問・目次・ボタン | Zen Maru Gothic Bold | [配布元](https://github.com/googlefonts/zen-marugothic)，[OFL 全文](public/licenses/zen-maru-gothic-OFL.txt) |
+| 本文 | BIZ UDPGothic Regular | [配布元](https://github.com/googlefonts/morisawa-biz-ud-gothic)，[OFL 全文](public/licenses/biz-udpgothic-OFL.txt) |
+
 ## CI/CD
 
 - CI（`.github/workflows/ci.yml`）：Pull Request 作成・更新時に Lint、単体テスト、ビルドを検証します。
