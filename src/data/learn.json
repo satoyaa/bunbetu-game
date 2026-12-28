@@ -1,46 +1,77 @@
 [
   {
-    "id": "pet-bottle",
-    "title": "ペットボトルのリサイクル",
-    "question": "ペットボトルを分けるのは、なぜ？",
+    "id": "waste-issues",
+    "title": "ごみ問題",
+    "question": "なぜ，ごみを減らすことが大切なの？",
     "explanations": [
       {
         "id": "landfill-space",
         "heading": "埋め立てる場所には限りがある",
-        "body": "日本では、ごみを埋め立てる場所に限りがある。\n埋め立てが続けば、空きがなくなる。",
+        "body": "ごみを処理したあとに残るものは，最終処分場に埋め立てるよ．\n埋め立てを続けると空きが少なくなり，いっぱいになった場所には，それ以上埋め立てられないよ．",
         "image": {
-          "src": "images/guide/流れる前にごみを分別.webp",
-          "alt": ""
+          "src": "images/learn/landfill-capacity-japan.webp",
+          "alt": "左から右へ進むにつれて埋立地の空きが減り，右端の日本地図に「限界」と示されている．"
         }
       },
       {
         "id": "recycle-materials",
-        "heading": "リサイクルで埋め立てを減らす",
-        "body": "ごみを資源に戻せば、埋め立てる量を減らせる。\n埋立地がいっぱいになる時期を遅らせられる。",
+        "heading": "分別したごみは資源にできる",
+        "body": "資源になるものを分別すると，新しい製品の材料にできるよ．たとえば，ペットボトルの本体はスポーツウェアの材料になることがあるよ．\nリサイクルをすると，埋め立てる量や，新しく使う資源の量を減らせるよ．",
         "image": {
-          "src": "images/waste/ペットボトル.webp",
-          "alt": ""
+          "src": "images/learn/recycling-reduces-landfill.webp",
+          "alt": "3本に分かれたコンベアで，ボトル本体はスポーツウェアに，キャップとラベルは荷物を載せる台に生まれ変わり，残ったごみは埋立地へ向かう．"
         }
+      }
+    ]
+  },
+  {
+    "id": "pet-bottle",
+    "title": "ペットボトルの分別",
+    "question": "ペットボトルは分別しよう！",
+    "explanations": [
+      {
+        "id": "sort-pet-bottle-parts",
+        "heading": "本体とキャップ・ラベルを別々に出そう",
+        "body": "広島市では，飲料用のペットボトル本体を洗い，軽くつぶして「ペットボトル」に出すよ．\n外したキャップとプラスチックのラベルは「リサイクルプラ」だよ．"
       },
       {
         "id": "remove-cap-and-label",
-        "heading": "キャップとラベルを外そう",
-        "body": "ボトル本体とは、プラスチックの種類がちがう。\n外したら、地域のルールにそって分けて出そう。",
+        "heading": "キャップとラベルを外して洗おう",
+        "body": "キャップとラベルを外して，飲み残しを捨てよう．中身を空にしたら，ボトルの中を水で洗おう．",
         "image": {
-          "src": "images/guide/ペットボトルは分解しよう.webp",
-          "alt": ""
+          "src": "images/learn/remove-cap-and-label.webp",
+          "alt": "空のペットボトルからキャップとラベルを外し，本体・キャップ・ラベルに分けた図．"
         }
       }
     ]
   },
   {
     "id": "hazardous-waste",
-    "title": "危険物の扱い",
-    "explanations": []
-  },
-  {
-    "id": "paper",
-    "title": "紙のリサイクル",
-    "explanations": []
+    "title": "電池の扱い",
+    "explanations": [
+      {
+        "id": "battery-fire",
+        "heading": "電池が火事の原因になることがある",
+        "body": "電池が原因で，年に3，4回火災が起きているよ．",
+        "image": {
+          "src": "images/learn/battery-fire.webp",
+          "alt": "ごみ処理工場のベルトコンベア上でごみ袋から煙と小さな火が出ており，吹き出しに電池が描かれている．"
+        }
+      },
+      {
+        "id": "battery-types",
+        "heading": "電池が入ってないか確認しよう",
+        "body": "おもちゃにも電池が入っていることが！？",
+        "image": {
+          "src": "images/learn/toy-battery.webp",
+          "alt": "熊のぬいぐるみの背中を指す吹き出しに，電池室に入った2本の電池が描かれている．"
+        }
+      },
+      {
+        "id": "battery-disposal",
+        "heading": "地域の案内に沿って出そう",
+        "body": "広島市では，乾電池・ボタン電池・モバイルバッテリーは「有害ごみ」だよ．電池の端子はテープで覆おう．壊れたり膨らんだりしていなければ，区役所の回収ボックスの対象か確認しよう．"
+      }
+    ]
   }
 ]
