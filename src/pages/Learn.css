@@ -1,18 +1,34 @@
 .learnContainer {
-  --learn-cover: #2d3d54;
-  --learn-cover-deep: #223146;
-  --learn-ink: #253247;
-  --learn-paper: #fffcf4;
-  --learn-marker: #f3e5b9;
+  --learn-cover: #c7dea9;
+  --learn-cover-edge: #79945e;
+  --learn-ink: #253a29;
+  --learn-paper: #fffef5;
+  --learn-rule: #d6e1c8;
+  --learn-marker: #e4efc4;
+  --learn-action: #386a43;
+  --learn-action-hover: #2a5435;
+  --learn-display-font: 'Zen Maru Gothic', 'Hiragino Maru Gothic ProN', 'Yu Gothic', Meiryo, sans-serif;
+  --learn-text-font: 'BIZ UDPGothic', 'Hiragino Sans', 'Yu Gothic', Meiryo, sans-serif;
   box-sizing: border-box;
   height: var(--app-h);
+  isolation: isolate;
   overflow: auto;
   padding: calc(22px + var(--safe-t)) calc(20px + var(--safe-r))
     calc(22px + var(--safe-b)) calc(20px + var(--safe-l));
-  background: #e9e5df;
+  background: #eaf1dd;
   color: var(--learn-ink);
-  font-family: 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', Meiryo, sans-serif;
+  font-family: var(--learn-text-font);
   text-align: left;
+}
+
+.learnContainer::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0 0 auto;
+  height: var(--app-h);
+  background: url('../assets/beauty2.webp') center / cover no-repeat;
+  content: '';
+  pointer-events: none;
 }
 
 .learnLayout {
@@ -23,10 +39,10 @@
   gap: 14px;
   min-height: 100%;
   padding: 8px 15px 10px 8px;
-  border: 1px solid var(--learn-cover-deep);
-  border-radius: 13px;
+  border: 1px solid var(--learn-cover-edge);
+  border-radius: 16px;
   background: var(--learn-cover);
-  box-shadow: 0 4px 0 #b7afa2, 0 9px 18px #302c2529;
+  box-shadow: 0 4px 0 #8ca773, 0 9px 18px #2a54352b;
 }
 
 .learnLayout::after {
@@ -34,14 +50,14 @@
   inset: 0 4px 0 auto;
   width: 5px;
   border-radius: 2px;
-  background: #18273b;
-  box-shadow: inset 1px 0 #ffffff20, 1px 0 2px #101c2c66;
+  background: var(--learn-cover-edge);
+  box-shadow: inset 1px 0 #ffffff50;
   content: '';
   pointer-events: none;
 }
 
 .learnContainer :focus-visible {
-  outline: 3px solid #546c91;
+  outline: 3px solid var(--learn-action-hover);
   outline-offset: 3px;
 }
 
@@ -54,13 +70,14 @@
   max-width: 100%;
   min-height: 44px;
   padding: 8px 14px;
-  border: 1px solid var(--learn-cover-deep);
-  border-radius: 6px;
-  background: var(--learn-cover);
-  color: #fff;
+  border: 1px solid var(--learn-button-border, var(--learn-action-hover));
+  border-radius: 10px;
+  background: var(--learn-button-background, var(--learn-action));
+  color: var(--learn-button-color, #fff);
   font: inherit;
+  font-family: var(--learn-display-font);
   font-size: clamp(1rem, 1.85vw, 1.26rem);
-  font-weight: 750;
+  font-weight: 700;
   line-height: 1.45;
   text-align: center;
   text-decoration: none;
@@ -70,7 +87,7 @@
 
 @media (hover: hover) {
   .learnAction:hover {
-    background: var(--learn-cover-deep);
+    background: var(--learn-button-hover, var(--learn-action-hover));
   }
 }
 

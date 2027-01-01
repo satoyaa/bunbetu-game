@@ -2,23 +2,25 @@
   display: flex;
   flex-direction: column;
   min-width: 0;
+  font-family: var(--learn-display-font);
   padding: 18px 12px 14px;
-  border: 1px solid #d7ccba;
-  border-radius: 9px 4px 4px 9px;
-  background: #f3ede0;
-  box-shadow: 0 2px #d6cbb7, 0 4px #aa9e87;
+  border: 1px solid var(--learn-rule);
+  border-radius: 11px 6px 6px 11px;
+  background: #f2f7e8;
+  box-shadow: 0 2px #dbe7ce, 0 4px #aebf9b;
 }
 
 .learnTopicNavTitle {
   margin: 0 12px 18px;
   padding-bottom: 9px;
-  border-bottom: 2px solid #7788a0;
+  border-bottom: 2px solid var(--learn-cover-edge);
   font-size: clamp(1.25rem, 2.4vw, 1.75rem);
-  font-weight: 800;
+  font-weight: 700;
 }
 
 .learnTopicList {
   display: grid;
+  gap: 6px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -26,10 +28,6 @@
 
 .learnTopicList > li {
   min-width: 0;
-}
-
-.learnTopicList > li + li {
-  border-top: 1px solid #d8cdbb;
 }
 
 .learnTopicButton {
@@ -40,12 +38,12 @@
   width: 100%;
   min-height: 56px;
   padding: 12px;
-  border: 0;
-  border-radius: 6px;
-  background: transparent;
+  border: 1px solid var(--learn-rule);
+  border-radius: 8px;
+  background: var(--learn-paper);
   color: inherit;
   font-size: clamp(1rem, 1.7vw, 1.2rem);
-  font-weight: 750;
+  font-weight: 700;
   line-height: 1.5;
   text-align: left;
   overflow-wrap: anywhere;
@@ -65,12 +63,13 @@
 
 .learnTopicButton::after {
   content: '';
-  color: #526582;
+  color: var(--learn-action);
 }
 
 .learnTopicButton[aria-pressed='true'] {
-  box-shadow: inset 4px 0 #526b92;
-  background: #dce5f1;
+  border-color: var(--learn-cover-edge);
+  box-shadow: inset 4px 0 var(--learn-action);
+  background: #dbeac8;
 }
 
 @media (forced-colors: active) {
@@ -82,15 +81,19 @@
 
 @media (hover: hover) {
   .learnTopicButton:hover {
-    background: #e8e2d5;
+    background: #eaf2de;
   }
 
   .learnTopicButton[aria-pressed='true']:hover {
-    background: #d2deef;
+    background: #cfe3b7;
   }
 }
 
 .learnReturn {
+  --learn-button-background: #e1eed3;
+  --learn-button-hover: #d2e6bd;
+  --learn-button-color: var(--learn-action-hover);
+  --learn-button-border: var(--learn-action);
   width: 100%;
   margin-top: auto;
 }

@@ -18,13 +18,14 @@
 
 .learnExplanationWithImage .learnExplanationText {
   padding-left: clamp(10px, 1.7vw, 21px);
-  border-left: 2px solid #b6beca;
+  border-left: 2px solid var(--learn-rule);
 }
 
 .learnExplanationHeading {
   margin: 0 0 5px;
+  font-family: var(--learn-display-font);
   font-size: clamp(1.05rem, 2vw, 1.42rem);
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1.5;
   overflow-wrap: anywhere;
 }
