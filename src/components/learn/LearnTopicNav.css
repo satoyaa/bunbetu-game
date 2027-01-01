@@ -1,0 +1,129 @@
+.learnTopicNav {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  font-family: var(--learn-display-font);
+  padding: 18px 12px 14px;
+  border: 1px solid var(--learn-rule);
+  border-radius: 11px 6px 6px 11px;
+  background: #f2f7e8;
+  box-shadow: 0 2px #dbe7ce, 0 4px #aebf9b;
+}
+
+.learnTopicNavTitle {
+  margin: 0 12px 18px;
+  padding-bottom: 9px;
+  border-bottom: 2px solid var(--learn-cover-edge);
+  font-size: clamp(1.25rem, 2.4vw, 1.75rem);
+  font-weight: 700;
+}
+
+.learnTopicList {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.learnTopicList > li {
+  min-width: 0;
+}
+
+.learnTopicButton {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  min-height: 56px;
+  padding: 12px;
+  border: 1px solid var(--learn-rule);
+  border-radius: 8px;
+  background: var(--learn-paper);
+  color: inherit;
+  font-size: clamp(1rem, 1.7vw, 1.2rem);
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: left;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.learnTopicButton::after,
+.learnChevron {
+  box-sizing: border-box;
+  width: 9px;
+  height: 9px;
+  flex: 0 0 auto;
+  border-top: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+
+.learnTopicButton::after {
+  content: '';
+  color: var(--learn-action);
+}
+
+.learnTopicButton[aria-pressed='true'] {
+  border-color: var(--learn-cover-edge);
+  box-shadow: inset 4px 0 var(--learn-action);
+  background: #dbeac8;
+}
+
+@media (forced-colors: active) {
+  .learnTopicButton[aria-pressed='true'] {
+    border-inline-start: 4px solid Highlight;
+    padding-inline-start: 8px;
+  }
+}
+
+@media (hover: hover) {
+  .learnTopicButton:hover {
+    background: #eaf2de;
+  }
+
+  .learnTopicButton[aria-pressed='true']:hover {
+    background: #cfe3b7;
+  }
+}
+
+.learnReturn {
+  --learn-button-background: #e1eed3;
+  --learn-button-hover: #d2e6bd;
+  --learn-button-color: var(--learn-action-hover);
+  --learn-button-border: var(--learn-action);
+  width: 100%;
+  margin-top: auto;
+}
+
+@media (min-width: 761px) {
+  .learnTopicList {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 760px) {
+  .learnTopicNav {
+    padding: 12px;
+  }
+
+  .learnTopicNavTitle {
+    margin: 0 0 8px;
+    padding-bottom: 5px;
+  }
+
+  .learnTopicList {
+    margin-bottom: 12px;
+  }
+
+  .learnTopicButton {
+    min-height: 44px;
+    padding: 8px 10px;
+  }
+
+  .learnReturn {
+    width: fit-content;
+  }
+}

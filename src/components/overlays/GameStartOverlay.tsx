@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useDifficulty } from "../../contexts/Difficulty";
 import { GAME_DIFFICULTY_DATA } from "../../data/difficulty";
 import { GUIDE_SLIDES } from "../../data/guide";
+import { hiroshimaWasteSortingGuideUrl } from "../../data/resourceLinks";
 import { usePageTransition } from "../../hooks/PageTransition";
 import ArrowCircleIcon from "./ArrowCircleIcon";
 import "./GameStartOverlay.css";
@@ -82,7 +83,7 @@ const GameStartOverlay = ({ onStart }: GameStartOverlayProps) => {
         </button>
         <span className="start-notion-reference" >
           ※分別は広島市のごみ分別50音事典に基づいています<br className="start-notion-sp-br"></br>
-          <a href="https://www.city.hiroshima.lg.jp/living/gomi-kankyo/1021277/1003072/1026094/1003180.html">広島市/ごみ分別50音事典</a>
+          <a href={hiroshimaWasteSortingGuideUrl}>広島市/ごみ分別50音事典</a>
         </span>
         
       </div>
